@@ -14,7 +14,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root { --navy:#0e2438; --navy2:#18354a; --gold:#bb9250; --gold-light:#dfbf84; --ink:#173044; --soft:#667681; --cream:#f7f5f1; --line:#dcdedb; --white:#fff; }
     *,*::before,*::after { box-sizing:border-box; }
@@ -28,9 +28,7 @@
     .site-header { background:var(--white); border-bottom:1px solid var(--line); }
     .nav { display:flex; align-items:center; justify-content:space-between; min-height:97px; gap:32px; }
     .brand { display:flex; align-items:center; gap:15px; text-decoration:none; min-width:0; }
-    .brand-mark { display:flex; align-items:center; justify-content:center; width:58px; height:58px; border:1px solid var(--navy); position:relative; flex-shrink:0; }
-    .brand-mark::after { content:''; position:absolute; bottom:7px; left:7px; right:7px; height:1px; background:var(--gold); }
-    .brand-mark span { font-family:Georgia,'Times New Roman',serif; font-size:31px; font-style:italic; letter-spacing:-5px; padding-right:5px; }
+    .brand-mark { display:block; width:70px; height:58px; object-fit:contain; flex-shrink:0; }
     .brand-name { display:block; color:var(--navy); font-weight:700; font-size:14px; letter-spacing:.14em; text-transform:uppercase; }
     .brand-sub { display:block; margin-top:5px; font-size:10px; text-transform:uppercase; letter-spacing:.16em; color:#62717d; }
     .nav-links { display:flex; gap:34px; align-items:center; white-space:nowrap; }
@@ -44,7 +42,7 @@
     .eyebrow::before { content:''; display:block; height:1px; width:44px; background:var(--gold); }
     h1,h2,h3,p { margin-top:0; }
     h1 { font-weight:400; font-size:clamp(45px,5.5vw,81px); line-height:1.09; letter-spacing:-.05em; max-width:750px; margin:27px 0 25px; }
-    h1 .script { display:block; font-family:Allura,'Snell Roundhand','Apple Chancery','Segoe Script','Brush Script MT',cursive; font-size:clamp(61px,7vw,108px); font-weight:400; line-height:.8; letter-spacing:0; color:var(--gold-light); margin:10px 0 15px -2px; }
+
     .intro { max-width:480px; line-height:1.8; color:#c9d1d7; font-size:15px; margin-bottom:35px; }
     .hero-actions { display:flex; flex-wrap:wrap; gap:13px; align-items:center; }
     .hero-capabilities { display:flex; flex-wrap:wrap; column-gap:20px; row-gap:9px; margin-top:42px; padding-top:21px; border-top:1px solid #42596a; color:#d5dee3; text-transform:uppercase; letter-spacing:.13em; font-size:10px; font-weight:700; }
@@ -57,15 +55,15 @@
     .button-outline { border-color:#74818a; color:#fff; }
     .button-outline:hover { border-color:var(--gold-light); }
     .hero-visual { min-height:375px; width:100%; display:flex; align-items:center; justify-content:center; position:relative; }
-    .drawing { position:relative; width:min(100%,355px); aspect-ratio:1 / 1; border:1px solid #4a6270; }
-    .drawing::before { content:''; position:absolute; inset:17px; border:1px solid #3d5260; }
-    .drawing::after { content:''; position:absolute; top:50%; left:-27px; right:-27px; height:1px; background:#415b68; }
-    .drawing-corner { position:absolute; inset:0; background:linear-gradient(90deg,transparent 49.8%,#415b68 49.8%,#415b68 50.1%,transparent 50.1%); }
-    .drawing-circle { position:absolute; border:1px solid #5c7480; border-radius:50%; width:72%; height:72%; left:14%; top:14%; }
-    .drawing-circle:after { content:''; position:absolute; border:1px solid #3d5260; border-radius:50%; inset:24px; }
-    .hero-pb { position:absolute; z-index:1; color:#f2e6d0; font-family:Georgia,serif; font-size:clamp(100px,12vw,168px); font-style:italic; letter-spacing:-.13em; padding-right:.13em; text-shadow:0 0 30px #0e2438; }
-    .drawing-label { position:absolute; left:30px; bottom:26px; z-index:2; background:var(--navy); padding:7px 8px; font-size:10px; color:var(--gold-light); letter-spacing:.18em; }
-    .micro { position:absolute; top:15px; right:17px; font-size:10px; color:#8195a0; letter-spacing:.12em; }
+
+
+
+
+
+
+
+
+
     .section { padding-top:92px; padding-bottom:92px; }
     .section-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:39px; }
     .kicker { font-size:11px; color:#917042; text-transform:uppercase; letter-spacing:.2em; font-weight:800; margin-bottom:17px; }
@@ -116,18 +114,77 @@
     .foot .signature { font-family:Allura,'Snell Roundhand','Apple Chancery','Segoe Script',cursive; color:var(--gold-light); font-size:28px; flex-shrink:0; }
     @media(max-width:1000px) { .nav-links {gap:17px;} .brand-name {font-size:12px;} .hero-inner {grid-template-columns:1.4fr .7fr; gap:10px;} .hero-visual {transform:scale(.85); transform-origin:right center;} }
     @media(min-width:761px) and (max-width:1000px) { .service-grid {grid-template-columns:repeat(2,minmax(0,1fr));} .service:nth-child(3) {border-left:0;padding-left:0;} .service:nth-child(n+3) {border-top:1px solid var(--line);} }
-    @media(max-width:760px) { .mobile-contact {display:inline-flex;} .nav { min-height:76px; } .brand-mark {width:49px;height:49px;} .brand-mark span {font-size:26px;} .nav-links {display:none;} .hero-inner { display:block; min-height:0; padding-top:78px; padding-bottom:80px;} .hero-visual {display:none;} .hero {min-height:0;} h1 {font-size:clamp(45px,10vw,69px);} h1 .script {font-size:clamp(65px,16vw,96px);} .intro {max-width:550px;} .section {padding-top:65px;padding-bottom:65px;} .section-head {display:block;} .head-note {margin-top:18px;} .service-grid {grid-template-columns:1fr;} .service,.service+.service {min-height:0; padding:28px 0; border-left:0;} .service + .service {border-top:1px solid var(--line);} .service h3 {margin:12px 0;} .capabilities {grid-template-columns:1fr;} .process-grid {grid-template-columns:1fr;} .process-step,.process-step + .process-step {padding:27px 0; border-left:0;} .process-step + .process-step {border-top:1px solid var(--line);} .process-step h3 {margin:13px 0 8px;} .cred-content {grid-template-columns:1fr;gap:30px;} .contact-inner {display:block;} .contact-actions {margin-top:28px;} .contact-methods {gap:16px;flex-direction:column;} .foot-inner {display:block;} .foot .signature {display:block; margin-top:14px;} }
+    @media(max-width:760px) { .mobile-contact {display:inline-flex;} .nav { min-height:76px; } .brand-mark {width:58px;height:49px;} .nav-links {display:none;} .hero-inner { display:block; min-height:0; padding-top:78px; padding-bottom:80px;} .hero-visual {display:none;} .hero {min-height:0;} h1 {font-size:clamp(45px,10vw,69px);} .intro {max-width:550px;} .section {padding-top:65px;padding-bottom:65px;} .section-head {display:block;} .head-note {margin-top:18px;} .service-grid {grid-template-columns:1fr;} .service,.service+.service {min-height:0; padding:28px 0; border-left:0;} .service + .service {border-top:1px solid var(--line);} .service h3 {margin:12px 0;} .capabilities {grid-template-columns:1fr;} .process-grid {grid-template-columns:1fr;} .process-step,.process-step + .process-step {padding:27px 0; border-left:0;} .process-step + .process-step {border-top:1px solid var(--line);} .process-step h3 {margin:13px 0 8px;} .cred-content {grid-template-columns:1fr;gap:30px;} .contact-inner {display:block;} .contact-actions {margin-top:28px;} .contact-methods {gap:16px;flex-direction:column;} .foot-inner {display:block;} .foot .signature {display:block; margin-top:14px;} }
     @media(max-width:420px) { .mobile-contact {font-size:9px;padding:9px 10px;} .brand-name {font-size:11px;} .brand-sub {font-size:9px;letter-spacing:.1em;} .hero-actions .button {width:100%;} .contact-actions .button {width:100%;} .states {font-size:25px;} .cred-card {padding:28px 24px;} }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
+
+    /* PB Engineering visual identity */
+    :root { --navy:#102235; --navy2:#182c40; --gold:#a17b47; --gold-light:#ddbd89; --ink:#172738; --soft:#4e5d6a; --cream:#f8f5ee; --line:#dcd5c8; --white:#fffdf8; }
+    body { font-family:Manrope,'Helvetica Neue',Arial,sans-serif; }
+    .topline { height:3px; }
+    .site-header { background:#fffdf8; }
+    .nav { min-height:90px; gap:clamp(14px,3vw,34px); }
+    .brand { gap:16px; }
+    .brand-mark { width:74px; }
+    .brand-name { font-family:Georgia,serif; font-size:21px; font-weight:500; letter-spacing:-.025em; text-transform:none; }
+    .brand-sub { color:#526171; font-size:9px; letter-spacing:.11em; }
+    .nav-links { gap:clamp(15px,2.1vw,29px); }
+    .nav-links a { font-size:10px; letter-spacing:.14em; }
+    .mobile-contact { min-height:44px; align-items:center; gap:5px; }
+    .hero { background:radial-gradient(ellipse at 82% 35%,#233b52 0%,#15293c 38%,#102235 75%); }
+    .hero-inner { grid-template-columns:minmax(0,1.2fr) minmax(0,.78fr); gap:clamp(25px,5vw,68px); min-height:585px; padding-block:76px; }
+    h1,h2,.service h3,.process-step h3 { font-family:Georgia,'Times New Roman',serif; font-weight:400; letter-spacing:-.04em; }
+    h1 { font-size:clamp(51px,6.65vw,100px); line-height:.99; margin:27px 0; }
+    h1 em { display:block; color:#e1c298; font-weight:400; margin-top:5px; }
+    .intro { max-width:510px; color:#dae0e7; font-size:15px; }
+    .hero-capabilities { color:#e4e9ef; margin-top:36px; max-width:565px; }
+    .button { letter-spacing:.105em; }
+    .button-gold { background:#e1c498; }
+    .brand-plaque { margin:0; position:relative; min-width:0; width:min(100%,390px); aspect-ratio:1.06; display:grid; place-items:center; background:linear-gradient(140deg,#fffaf0,#e9decc); color:#193049; border:1px solid #b99b6d; box-shadow:0 22px 70px #060c1655; }
+    .brand-plaque::before { position:absolute; inset:12px; border:1px solid #b99b6d; content:''; pointer-events:none; }
+    .brand-plaque img { display:block; width:64%; height:auto; margin-bottom:15px; }
+    .brand-plaque figcaption { position:absolute; inset:auto 24px 31px; text-align:center; font-size:10px; font-weight:800; letter-spacing:.23em; text-transform:uppercase; }
+    .hero-visual { transform:none; min-height:0; }
+    .section { padding-block:clamp(64px,8vw,112px); }
+    .section-head { margin-bottom:31px; }
+    .kicker,.step-number,.service-index,.small-label { color:#76552b; }
+    h2 { font-size:clamp(36px,4.25vw,58px); line-height:1.03; }
+    .head-note { max-width:405px; font-size:14px; }
+    .service-grid { border:0; gap:20px; }
+    .service,.service+.service { background:#fffdf8; border:1px solid #d6ccba; padding:30px 33px; min-height:0; }
+    .service h3,.process-step h3 { font-size:29px; }
+    .service p,.process-step p { font-size:14px; }
+    .work { background:#eee8dc; border-color:#ded4c4; }
+    .cap span { color:#76552b; }
+    .credential { background:#fffdf8; }
+    .cred-card { border-color:#d6ccba; background:#f8f5ee; }
+    .contact-section { background:#152a3e; }
+    .foot { background:#0b1a29; }
+    .foot .signature { font-family:Georgia,serif; font-size:20px; font-style:italic; }
+    @media(max-width:1000px) and (min-width:761px) { .brand-sub { display:none; } .nav-links { gap:14px; } }
+    @media(max-width:760px) {
+      .nav { min-height:74px; }
+      .brand { gap:11px; }
+      .brand-mark { width:59px; height:42px; }
+      .brand-name { font-size:19px; }
+      .brand-sub { font-size:8px; }
+      .hero-inner { padding-block:51px 56px; min-height:0; }
+      h1 { font-size:clamp(45px,10.2vw,72px); }
+      .intro { margin-bottom:25px; }
+      .hero-capabilities { margin-top:25px; }
+      .service,.service+.service { padding:25px; }
+      .service h3 { margin:12px 0; }
+    }
+    @media(max-width:350px) { .brand-sub { display:none; } }
   </style>
 </head>
 <body>
   <div class="topline" aria-hidden="true"></div>
   <header class="site-header" id="top">
     <div class="container nav">
-      <a href="#top" class="brand" aria-label="Pedro Bencosme, P.E., home">
-        <span class="brand-mark"><span>PB</span></span>
-        <span><span class="brand-name">Pedro Bencosme, P.E.</span><span class="brand-sub">Independent Engineering Consultant</span></span>
+      <a href="#top" class="brand" aria-label="PB Engineering home">
+        <img class="brand-mark" src="pbe-monogram.webp" width="70" height="58" alt="">
+        <span><span class="brand-name">PB Engineering</span><span class="brand-sub">Pedro Bencosme, P.E.</span></span>
       </a>
       <nav class="nav-links" aria-label="Main navigation"><a href="#services">Disciplines</a><a href="#capabilities">Services</a><a href="#approach">Approach</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
       <a class="mobile-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
@@ -138,7 +195,7 @@
       <div class="container hero-inner">
         <div>
           <div class="eyebrow">Independent Professional Engineer</div>
-          <h1>Engineering,<span class="script">made simple.</span></h1>
+          <h1>Engineering,<em>made simple.</em></h1>
           <p class="intro">Fire sprinkler and fire alarm engineering for contractors and project teams. Work directly with Pedro Bencosme, P.E., for contract drawings, independent peer review, supervised quality control, and professional signing and sealing where appropriate.</p>
           <div class="hero-actions">
             <a class="button button-gold" href="mailto:pedrobencosmevillar@outlook.com?subject=Fire%20Sprinkler%20or%20Fire%20Alarm%20Project&amp;body=Hello%20Pedro%2C%0A%0AI%20would%20like%20to%20discuss%20engineering%20services%20for%20a%20fire%20protection%20project.%0A%0AProject%20%2F%20Building%3A%0ALocation%20(city%2C%20state)%3A%0ASystem%20(Fire%20Sprinkler%20%2F%20Fire%20Alarm)%3A%0ARequested%20service%20(Contract%20Drawings%20%2F%20Peer%20Review%20%2F%20Supervised%20QC%20%2F%20Signing%20and%20Sealing)%3A%0AAvailable%20drawings%20and%20calculations%3A%0ATarget%20deadline%3A%0ABest%20contact%20number%3A%0A%0AThank%20you%2C%0A">Discuss Your Project <span aria-hidden="true">↗</span></a>
@@ -147,8 +204,7 @@
           <div class="hero-capabilities" aria-label="Core engineering services"><span>Contract Drawings</span><span>Peer Review</span><span>Supervised QC</span><span>Signing &amp; Sealing*</span></div>
         </div>
         <div class="hero-visual" aria-hidden="true">
-          <div class="drawing"><div class="drawing-corner"></div><div class="drawing-circle"></div><div class="micro">P.B. / 001</div><div class="drawing-label">FIRE SPRINKLER • FIRE ALARM</div></div>
-          <div class="hero-pb">PB</div>
+          <figure class="brand-plaque"><img src="pbe-monogram.webp" width="240" height="108" alt=""><figcaption>Fire Protection Engineering</figcaption></figure>
         </div>
       </div>
     </section>
