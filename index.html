@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e2438">
   <meta name="description" content="Fire sprinkler and fire alarm contract drawings, independent peer review, supervised engineering QC, and professional signing and sealing where authorized.">
-  <meta property="og:title" content="Pedro Bencosme, P.E. | Independent Engineering Consultant">
+  <meta property="og:title" content="PB Engineering | Fire Sprinkler &amp; Fire Alarm Engineering">
   <meta property="og:description" content="Fire sprinkler and fire alarm contract drawings, independent peer review, supervised engineering QC, and professional signing and sealing where authorized.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pedrobencosmee.github.io/pb-engineering/">
   <link rel="canonical" href="https://pedrobencosmee.github.io/pb-engineering/">
-  <title>Pedro Bencosme, P.E. | Independent Engineering Consultant</title>
+  <title>PB Engineering | Fire Sprinkler &amp; Fire Alarm Engineering</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -176,9 +176,35 @@
       .service h3 { margin:12px 0; }
     }
     @media(max-width:350px) { .brand-sub { display:none; } }
+
+    .skip-link {position:absolute; left:18px; top:12px; transform:translateY(-160%); z-index:5; padding:12px 18px; color:#102235; background:#fffdf8;}
+    .skip-link:focus {transform:none;}
+    .hero h1 {font-size:clamp(52px,6vw,89px); max-width:720px;}
+    .hero .intro {max-width:520px;}
+    .deliverables {margin:16px 0 0; padding-left:18px; font-size:14px; line-height:1.8; color:var(--ink);}
+    .deliverables li::marker {color:#76552b;}
+    .cap {min-height:92px; padding-block:17px;}
+    .cap h3 {font-size:16px; margin:0 0 5px; font-weight:700;}
+    .cap p {font-size:13px; line-height:1.6; color:var(--soft); font-weight:400;}
+    .inquiry-grid {display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:clamp(25px,5vw,64px); align-items:start;}
+    .inquiry-intro .contact-actions {margin-top:25px;}
+    .inquiry-form {padding:clamp(19px,3vw,32px); border:1px solid #c9af84; background:#fffdf8; color:var(--ink);}
+    .inquiry-form[hidden] {display:none;}
+    .form-grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; margin-bottom:18px;}
+    .form-grid label {min-width:0; display:grid; align-content:start; gap:7px; color:#23364a; font-size:13px; font-weight:700;}
+    .form-span {grid-column:1 / -1;}
+    .form-grid input,.form-grid select,.form-grid textarea {width:100%; min-width:0; min-height:44px; background:#fff; color:var(--navy); border:1px solid #8b949b; border-radius:3px; padding:9px 10px; font:inherit; font-size:16px; font-weight:400;}
+    .form-grid textarea {resize:vertical;}
+    .form-grid input:focus-visible,.form-grid select:focus-visible,.form-grid textarea:focus-visible,.inquiry-form button:focus-visible {outline:2px solid #76552b; outline-offset:2px;}
+    .inquiry-form button {cursor:pointer;}
+    .form-note {margin:12px 0 0; color:#4e5d6a; font-size:12px; line-height:1.65;}
+    @media(max-width:760px) {.hero h1 {font-size:clamp(41px,10.8vw,68px);} .inquiry-grid {grid-template-columns:minmax(0,1fr);} }
+    @media(max-width:470px) {.form-grid {grid-template-columns:minmax(0,1fr);} .inquiry-form button {width:100%;} }
+    @media(prefers-reduced-motion:reduce) {.button:hover {transform:none;} }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="topline" aria-hidden="true"></div>
   <header class="site-header" id="top">
     <div class="container nav">
@@ -186,20 +212,20 @@
         <img class="brand-mark" src="pbe-monogram.webp" width="70" height="58" alt="">
         <span><span class="brand-name">PB Engineering</span><span class="brand-sub">Pedro Bencosme, P.E.</span></span>
       </a>
-      <nav class="nav-links" aria-label="Main navigation"><a href="#services">Disciplines</a><a href="#capabilities">Services</a><a href="#approach">Approach</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#services">Systems</a><a href="#capabilities">Services</a><a href="#approach">Approach</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
       <a class="mobile-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main>
+  <main id="main-content">
     <section class="hero" aria-label="Introduction">
       <div class="container hero-inner">
         <div>
-          <div class="eyebrow">Independent Professional Engineer</div>
-          <h1>Engineering,<em>made simple.</em></h1>
-          <p class="intro">Fire sprinkler and fire alarm engineering for contractors and project teams. Work directly with Pedro Bencosme, P.E., for contract drawings, independent peer review, supervised quality control, and professional signing and sealing where appropriate.</p>
+          <div class="eyebrow">Fire sprinkler &amp; fire alarm</div>
+          <h1>Fire protection<em>engineering.</em></h1>
+          <p class="intro">Work directly with Pedro Bencosme, P.E., on fire sprinkler and fire alarm drawings, calculations, and technical reviews. PE signing and sealing is available where authorized and under responsible charge.</p>
           <div class="hero-actions">
-            <a class="button button-gold" href="mailto:pedrobencosmevillar@outlook.com?subject=Fire%20Sprinkler%20or%20Fire%20Alarm%20Project&amp;body=Hello%20Pedro%2C%0A%0AI%20would%20like%20to%20discuss%20engineering%20services%20for%20a%20fire%20protection%20project.%0A%0AProject%20%2F%20Building%3A%0ALocation%20(city%2C%20state)%3A%0ASystem%20(Fire%20Sprinkler%20%2F%20Fire%20Alarm)%3A%0ARequested%20service%20(Contract%20Drawings%20%2F%20Peer%20Review%20%2F%20Supervised%20QC%20%2F%20Signing%20and%20Sealing)%3A%0AAvailable%20drawings%20and%20calculations%3A%0ATarget%20deadline%3A%0ABest%20contact%20number%3A%0A%0AThank%20you%2C%0A">Discuss Your Project <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="contact.vcf" download="Pedro_Bencosme_PE_Contact.vcf">Save Contact <span aria-hidden="true">↓</span></a>
+            <a class="button button-gold" href="#contact">Request a Quote <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#services">Explore Services <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-capabilities" aria-label="Core engineering services"><span>Contract Drawings</span><span>Peer Review</span><span>Supervised QC</span><span>Signing &amp; Sealing*</span></div>
         </div>
@@ -209,47 +235,65 @@
       </div>
     </section>
     <section class="section container" id="services">
-      <div class="section-head"><div><div class="kicker">01 / Disciplines</div><h2>Focused expertise.<br>Practical solutions.</h2></div><p class="head-note">Contract drawings and technical review for fire sprinkler and fire alarm systems. Each engagement is evaluated for scope, professional competency, and jurisdictional authorization.</p></div>
+      <div class="section-head"><div><div class="kicker">01 / Systems</div><h2>Fire sprinkler and fire alarm</h2></div><p class="head-note">For new systems and modifications. Deliverables are confirmed for each project before work begins.</p></div>
       <div class="service-grid">
-        <article class="service"><span class="service-index">01 — FS</span><h3>Fire Sprinkler</h3><p>Contract drawings for new sprinkler systems and modifications, including system layouts, riser diagrams, design criteria, and hydraulic calculations as scoped. Peer review of existing drawings and calculations is also available.</p></article>
-        <article class="service"><span class="service-index">02 — FA</span><h3>Fire Alarm</h3><p>Contract drawings for new fire alarm systems and modifications, including device layouts, riser diagrams, sequence of operations, and battery and voltage-drop calculations as scoped. Peer review of existing drawings and calculations is also available.</p></article>
+        <article class="service"><span class="service-index">01 — FS</span><h3>Fire Sprinkler</h3><p>Sprinkler drawing packages and technical review.</p><ul class="deliverables"><li>System layouts and riser diagrams</li><li>Design criteria and hydraulic calculations</li><li>Review of existing drawings and calculations</li></ul></article>
+        <article class="service"><span class="service-index">02 — FA</span><h3>Fire Alarm</h3><p>Fire alarm drawing packages and technical review.</p><ul class="deliverables"><li>Device layouts and riser diagrams</li><li>Sequence of operations</li><li>Battery and voltage-drop calculations</li></ul></article>
       </div>
     </section>
     <section class="section work" id="capabilities">
-      <div class="container"><div class="kicker">02 / Services</div><h2>Professional engineering support.</h2>
+      <div class="container"><div class="kicker">02 / Services</div><h2>Engineering services</h2>
         <div class="capabilities">
-          <div class="cap"><p>Contract Drawings</p><span aria-hidden="true">01</span></div>
-          <div class="cap"><p>Independent Peer Review</p><span aria-hidden="true">02</span></div>
-          <div class="cap"><p>Supervised Engineering QC</p><span aria-hidden="true">03</span></div>
-          <div class="cap"><p>Professional Signing &amp; Sealing*</p><span aria-hidden="true">04</span></div>
+          <div class="cap"><div><h3>Contract Drawings</h3><p>Drawings and calculations prepared to the agreed scope.</p></div><span aria-hidden="true">01</span></div>
+          <div class="cap"><div><h3>Independent Peer Review</h3><p>Documented comments on the existing drawings and calculations.</p></div><span aria-hidden="true">02</span></div>
+          <div class="cap"><div><h3>Supervised Engineering QC</h3><p>Technical checks coordinated with the project team.</p></div><span aria-hidden="true">03</span></div>
+          <div class="cap"><div><h3>Professional Signing &amp; Sealing*</h3><p>Only where authorized and under appropriate responsible charge.</p></div><span aria-hidden="true">04</span></div>
         </div>
       </div>
     </section>
     <section class="section process" id="approach">
       <div class="container">
-        <div class="section-head"><div><div class="kicker">03 / Approach</div><h2>Clear scope.<br>Confident next steps.</h2></div><p class="head-note">Direct business-to-business professional relationships. Start with the project essentials and work directly with an independent engineer to define the appropriate scope.</p></div>
+        <div class="section-head"><div><div class="kicker">03 / Approach</div><h2>What to expect</h2></div><p class="head-note">Work directly with Pedro from the initial project inquiry through the agreed deliverables.</p></div>
         <div class="process-grid">
           <div class="process-step"><span class="step-number">01 / SHARE</span><h3>Send the essentials.</h3><p>Provide the project location, discipline, existing plans or scope, and target schedule.</p></div>
           <div class="process-step"><span class="step-number">02 / DEFINE</span><h3>Confirm the scope.</h3><p>Agree on the drawings or review deliverables, who is responsible for the engineering, and whether signing and sealing is appropriate.</p></div>
-          <div class="process-step"><span class="step-number">03 / DELIVER</span><h3>Move forward clearly.</h3><p>Receive the agreed drawing package or documented review findings. Peer review alone does not transfer design responsibility or qualify a package for sealing.</p></div>
+          <div class="process-step"><span class="step-number">03 / DELIVER</span><h3>Receive the deliverables.</h3><p>Receive the agreed drawing package or documented review findings. Peer review alone does not transfer design responsibility or qualify a package for sealing.</p></div>
         </div>
-        <a class="process-link" href="mailto:pedrobencosmevillar@outlook.com?subject=Fire%20Sprinkler%20or%20Fire%20Alarm%20Project&amp;body=Hello%20Pedro%2C%0A%0AI%20would%20like%20to%20discuss%20engineering%20services%20for%20a%20fire%20protection%20project.%0A%0AProject%20%2F%20Building%3A%0ALocation%20(city%2C%20state)%3A%0ASystem%20(Fire%20Sprinkler%20%2F%20Fire%20Alarm)%3A%0ARequested%20service%20(Contract%20Drawings%20%2F%20Peer%20Review%20%2F%20Supervised%20QC%20%2F%20Signing%20and%20Sealing)%3A%0AAvailable%20drawings%20and%20calculations%3A%0ATarget%20deadline%3A%0ABest%20contact%20number%3A%0A%0AThank%20you%2C%0A">Share your project details <span aria-hidden="true">↗</span></a>
+        <a class="process-link" href="#contact">Share your project details <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <section class="section credential" id="credentials">
       <div class="container cred-content">
-        <div><div class="kicker">04 / Credentials</div><h2>Work directly with<br>your engineer.</h2><p>I practice as an independent professional engineer under my personal professional name. Clients work directly with me for project scoping, contract drawings, technical review, and coordination. Each engagement is subject to confirmed competency, jurisdictional authorization and responsible charge.</p></div>
+        <div><div class="kicker">04 / Credentials</div><h2>Work directly with<br>your engineer.</h2><p>I practice independently under my professional name, Pedro Bencosme, P.E. You’ll work directly with me to define the scope, deliverables, and engineering responsibilities. Each engagement is subject to applicable authorization and responsible charge.</p></div>
         <div class="cred-card"><div class="small-label">Professional Engineer — States Listed</div><div class="states">NJ · IL · CT · PA · FL · DE</div></div>
       </div>
     </section>
     <section class="contact-section" id="contact">
       <div class="container">
-        <div class="contact-inner"><div><div class="kicker">05 / Let's Connect</div><h2>Tell me about your project.</h2><p class="contact-sub">Include the project location, discipline, available plans, and target deadline.</p></div>
-          <div class="contact-actions"><a class="button button-gold" href="mailto:pedrobencosmevillar@outlook.com?subject=Fire%20Sprinkler%20or%20Fire%20Alarm%20Project&amp;body=Hello%20Pedro%2C%0A%0AI%20would%20like%20to%20discuss%20engineering%20services%20for%20a%20fire%20protection%20project.%0A%0AProject%20%2F%20Building%3A%0ALocation%20(city%2C%20state)%3A%0ASystem%20(Fire%20Sprinkler%20%2F%20Fire%20Alarm)%3A%0ARequested%20service%20(Contract%20Drawings%20%2F%20Peer%20Review%20%2F%20Supervised%20QC%20%2F%20Signing%20and%20Sealing)%3A%0AAvailable%20drawings%20and%20calculations%3A%0ATarget%20deadline%3A%0ABest%20contact%20number%3A%0A%0AThank%20you%2C%0A">Discuss Your Project <span aria-hidden="true">↗</span></a><a class="button button-outline" href="tel:+18564629740">Call Pedro <span aria-hidden="true">↗</span></a></div></div>
+        <div class="inquiry-grid">
+          <div class="inquiry-intro">
+            <div class="kicker">05 / Project Inquiry</div>
+            <h2>Request a quote</h2>
+            <p class="contact-sub">Share your project location, the work you need, and your target date. I’ll review the scope before quoting.</p>
+            <div class="contact-actions"><a class="button button-outline" href="tel:+18564629740">Call Pedro <span aria-hidden="true">↗</span></a><a class="button button-outline" href="mailto:pedrobencosmevillar@outlook.com?subject=Fire%20Sprinkler%20or%20Fire%20Alarm%20Project&amp;body=Hello%20Pedro%2C%0A%0AI%20would%20like%20to%20discuss%20engineering%20services%20for%20a%20fire%20protection%20project.%0A%0AProject%20%2F%20Building%3A%0ALocation%20(city%2C%20state)%3A%0ASystem%20(Fire%20Sprinkler%20%2F%20Fire%20Alarm)%3A%0ARequested%20service%20(Contract%20Drawings%20%2F%20Peer%20Review%20%2F%20Supervised%20QC%20%2F%20Signing%20and%20Sealing)%3A%0AAvailable%20drawings%20and%20calculations%3A%0ATarget%20deadline%3A%0ABest%20contact%20number%3A%0A%0AThank%20you%2C%0A">Email Directly <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <form class="inquiry-form" id="project-inquiry" hidden>
+            <div class="form-grid">
+              <label>Project name <input name="project" required maxlength="100" placeholder="e.g. Main Street fit-out"></label>
+              <label>City and state <input name="location" required maxlength="100" placeholder="e.g. Plainfield, NJ"></label>
+              <label>System <select name="system" required><option value="">Select a system</option><option>Fire sprinkler</option><option>Fire alarm</option><option>Fire sprinkler and fire alarm</option></select></label>
+              <label>Target submittal <input name="deadline" type="date"></label>
+              <label class="form-span">What do you need? <textarea name="details" maxlength="500" rows="3" placeholder="Drawings, calculations, peer review, or other project details"></textarea></label>
+            </div>
+            <button type="submit" class="button button-gold">Open email draft <span aria-hidden="true">↗</span></button>
+            <p class="form-note" id="inquiry-note" aria-live="polite">Opens your email app with these details. Nothing is sent automatically. Attach available plans there.</p>
+          </form>
+        </div>
         <div class="contact-methods"><a href="mailto:pedrobencosmevillar@outlook.com">pedrobencosmevillar@outlook.com</a><a href="tel:+18564629740">(856) 462-9740</a><a href="sms:+18564629740">Send a Text Message</a><a href="contact.vcf" download="Pedro_Bencosme_PE_Contact.vcf">Download Contact Card ↓</a></div>
       </div>
     </section>
   </main>
   <footer class="foot"><div class="container foot-inner"><small>* Engagements are subject to confirmed professional competency, active state licensure, applicable business or firm authorization, and project requirements. Signing and sealing are available only for work under appropriate responsible charge and where permitted. Peer review alone does not qualify work for sealing. No stamp-only service.</small><span class="signature">Engineering Made Simple</span></div></footer>
+  <script src="project-inquiry.js" defer></script>
 </body>
 </html>
