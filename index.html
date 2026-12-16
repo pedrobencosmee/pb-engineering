@@ -201,6 +201,28 @@
     @media(max-width:760px) {.hero h1 {font-size:clamp(41px,10.8vw,68px);} .inquiry-grid {grid-template-columns:minmax(0,1fr);} }
     @media(max-width:470px) {.form-grid {grid-template-columns:minmax(0,1fr);} .inquiry-form button {width:100%;} }
     @media(prefers-reduced-motion:reduce) {.button:hover {transform:none;} }
+
+    /* Technical homepage direction */
+    .hero {background:#142536;}
+    .hero-inner {min-height:0; padding-block:clamp(55px,7vw,92px); grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);}
+    .hero h1 {font-size:clamp(47px,6.2vw,90px); margin:23px 0; color:#fffdf8;}
+    .hero .intro {margin-bottom:19px;}
+    .hero-credentials {display:flex; flex-wrap:wrap; column-gap:15px; row-gap:5px; align-items:baseline; margin-bottom:24px; font-size:14px; color:#f4ecdc;}
+    .hero-credentials strong {font-weight:800;}
+    .hero-credentials span {font-size:12px; color:#d8dee6;}
+    .hero-capabilities {margin-top:27px;}
+    .technical-sheet {margin:0; width:min(100%,490px); background:#192a3a; border:1px solid #596775; min-width:0;}
+    .technical-header,.technical-sheet figcaption {display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:5px 16px; padding:13px 16px; color:#f2e8d7;}
+    .technical-header {font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.16em; border-bottom:1px solid #596775;}
+    .technical-sheet svg {width:100%; height:auto; display:block;}
+    .technical-sheet figcaption {font-size:12px; border-top:1px solid #596775;}
+    .technical-sheet figcaption span {color:#d8dee6; font-size:11px;}
+    @media(max-width:760px) {
+      .hero h1 {font-size:clamp(36px,10vw,66px);}
+      .hero-inner {padding-block:44px 49px;}
+      .hero-visual {display:flex; margin-top:30px; justify-content:flex-start;}
+      .technical-header,.technical-sheet figcaption {padding:10px 12px;}
+    }
   </style>
 </head>
 <body>
@@ -220,17 +242,39 @@
     <section class="hero" aria-label="Introduction">
       <div class="container hero-inner">
         <div>
-          <div class="eyebrow">Fire sprinkler &amp; fire alarm</div>
-          <h1>Fire protection<em>engineering.</em></h1>
-          <p class="intro">Work directly with Pedro Bencosme, P.E., on fire sprinkler and fire alarm drawings, calculations, and technical reviews. PE signing and sealing is available where authorized and under responsible charge.</p>
+          <div class="eyebrow">Independent engineering for contractors</div>
+          <h1>Fire protection<br>engineering</h1>
+          <p class="intro">Fire sprinkler and fire alarm drawings, calculations, and technical review. PE signing and sealing is available where authorized and under responsible charge.</p>
+          <div class="hero-credentials"><strong>Pedro Bencosme, P.E.</strong><span>Licensure: NJ · IL · CT · PA · FL · DE</span></div>
           <div class="hero-actions">
             <a class="button button-gold" href="#contact">Request a Quote <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#services">Explore Services <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-capabilities" aria-label="Core engineering services"><span>Contract Drawings</span><span>Peer Review</span><span>Supervised QC</span><span>Signing &amp; Sealing*</span></div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <figure class="brand-plaque"><img src="pbe-monogram.webp" width="240" height="108" alt=""><figcaption>Fire Protection Engineering</figcaption></figure>
+        <div class="hero-visual">
+          <figure class="technical-sheet" aria-label="Illustrative sprinkler riser schematic. Not for construction.">
+            <div class="technical-header"><span>Fire sprinkler</span><span>Illustrative detail</span></div>
+            <svg viewBox="0 0 420 240" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs><pattern id="riser-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#374a5b" stroke-width=".7"/></pattern></defs>
+                <rect width="420" height="240" fill="url(#riser-grid)"/>
+                <path d="M29 208H128V55H263" fill="none" stroke="#d6e2eb" stroke-width="3" stroke-linejoin="round" />
+                <path d="m255 49 9 6-9 6" fill="none" stroke="#d6e2eb" stroke-width="2"/>
+                <path d="M128 96H219m-91 42h77m-77 33h110" fill="none" stroke="#bfaa88" stroke-width="1"/>
+                <path d="M128 133H151v-13" fill="none" stroke="#d6e2eb" stroke-width="1.5"/>
+                <circle cx="151" cy="112" r="8" fill="#192a3a" stroke="#d6e2eb" stroke-width="1.4"/>
+                <path d="m151 112 3-3" stroke="#d6e2eb" stroke-width="1.1"/>
+                <path d="M116 159h24v20h-24zm9 4 6 12m0-12-6 12" fill="#192a3a" stroke="#e2c69c" stroke-width="1.5"/>
+                <path d="M65 199v18m7-18v18" stroke="#d6e2eb" stroke-width="1.5"/>
+                <g fill="#eee2ce" font-family="system-ui, sans-serif" font-size="13" letter-spacing=".16">
+                  <text x="277" y="60">To sprinkler system</text>
+                  <text x="226" y="100">Sprinkler riser</text>
+                  <text x="213" y="141">Gauge connection</text>
+                  <text x="246" y="175">Control valve</text>
+                  <text x="29" y="230">Water supply</text>
+                </g>
+              </svg>
+            <figcaption><strong>Sprinkler riser schematic</strong><span>Not for construction</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
